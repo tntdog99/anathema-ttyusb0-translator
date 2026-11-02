@@ -27,6 +27,8 @@ ENQ = 0x05
 ACK = 0x06
 BEL = 0x07
 SYN = 0x16
+EOM = 0x19
+
 
 # status messages for betweem 0x03(ETX) & 0x04(EOT)
 status_table: dict[int, str] = {
@@ -35,6 +37,7 @@ status_table: dict[int, str] = {
     ACK: "ACK",
     BEL: "BEL",
     SYN: "SYN",
+    EOM: "EOM",
 }
 
 # handle other control codes, such as END_OF_MEDIUM and CANCEL_TEXT
