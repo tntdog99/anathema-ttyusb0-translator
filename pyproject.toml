@@ -1,7 +1,7 @@
 [project]
 name = "anathema-ttyusb0-translator"
-version = "0.3.1"
-description = "a script to help decode ttyUSB0 [M.A.S.L] messages"
+version = "0.3.2"
+description = "a script to help decode ttyUSB0 [M.A.S.L] messages for the anathema-000 ARG"
 readme = "README.md"
 authors = [
     { name = "tntdog99", email = "epicghast12@gmail.com" }
