@@ -26,6 +26,7 @@ NUL = 0x00
 ENQ = 0x05
 ACK = 0x06
 BEL = 0x07
+NAK = 0x15
 SYN = 0x16
 EOM = 0x19
 
@@ -36,6 +37,7 @@ status_table: dict[int, str] = {
     ENQ: "ENQ",
     ACK: "ACK",
     BEL: "BEL",
+    NAK: 'NAK',
     SYN: "SYN",
     EOM: "EOM",
 }
