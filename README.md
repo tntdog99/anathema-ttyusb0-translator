@@ -1,4 +1,4 @@
-# a script to help decode ttyUSB0 [M.A.S.L] messages
+# a script to help decode ttyUSB0 [M.A.S.L] messages for the anathema-000 ARG
 
 ## installation
 
@@ -75,7 +75,9 @@ naming format: \<BYTE\>, \<NAME\>, \<MEANING\>
 0x05: ENQ  
 0x06: ACK  
 0x07: BEL  
-0x016: SYN  
+0x15: NAK  
+0x16: SYN  
+0x19: EOM  
 
 #### footer:  
 0x19: EOM, end of medium  
